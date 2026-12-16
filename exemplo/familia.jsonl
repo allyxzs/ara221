@@ -1,0 +1,29 @@
+{"tipo":"membro","nome":"Ana","papel":"mãe"}
+{"tipo":"membro","nome":"Bruno","papel":"pai"}
+{"tipo":"membro","nome":"Clara","papel":"filha, 16"}
+{"tipo":"membro","nome":"Léo","papel":"filho, 9"}
+{"tipo":"rotina","titulo":"Levar Léo à escola","responsavel":"Ana","dia":"seg","inicio":"07:30","fim":"08:10","categoria":"escola"}
+{"tipo":"rotina","titulo":"Buscar Léo na escola","responsavel":"Bruno","dia":"seg","inicio":"17:30","fim":"18:10","categoria":"escola"}
+{"tipo":"rotina","titulo":"Arrumar a mochila do Léo","responsavel":"Clara","dia":"seg","inicio":"20:00","fim":"20:20","categoria":"casa"}
+{"tipo":"rotina","titulo":"Treino de vôlei","responsavel":"Clara","dia":"ter","inicio":"18:00","fim":"19:30","categoria":"esporte"}
+{"tipo":"rotina","titulo":"Preparar o jantar","responsavel":"Bruno","dia":"ter","inicio":"19:00","fim":"20:00","categoria":"cozinha"}
+{"tipo":"rotina","titulo":"Levar Léo à natação","responsavel":"Ana","dia":"qua","inicio":"16:00","fim":"17:00","categoria":"esporte"}
+{"tipo":"rotina","titulo":"Ligação com a escola","responsavel":"Ana","dia":"qua","inicio":"16:30","fim":"17:10","categoria":"escola"}
+{"tipo":"rotina","titulo":"Buscar Léo na natação","responsavel":"Bruno","dia":"qua","inicio":"17:00","fim":"17:30","categoria":"esporte"}
+{"tipo":"rotina","titulo":"Revisar mochila e lição","responsavel":"Bruno","dia":"qui","inicio":"19:00","fim":"19:40","categoria":"escola"}
+{"tipo":"rotina","titulo":"Ajudar Léo na leitura","responsavel":"Clara","dia":"qui","inicio":"19:30","fim":"20:00","categoria":"leitura"}
+{"tipo":"rotina","titulo":"Compras da semana","responsavel":"Ana","dia":"sex","inicio":"18:00","fim":"19:00","categoria":"mercado"}
+{"tipo":"rotina","titulo":"Pizza em família","responsavel":"Bruno","dia":"sex","inicio":"19:00","fim":"20:00","categoria":"cozinha"}
+{"tipo":"rotina","titulo":"Passear com o cachorro","responsavel":"Clara","dia":"sab","inicio":"09:00","fim":"09:40","categoria":"pet"}
+{"tipo":"rotina","titulo":"Organizar a despensa","responsavel":"Ana","dia":"sab","inicio":"10:00","fim":"11:00","categoria":"casa"}
+{"tipo":"rotina","titulo":"Preparar o almoço de domingo","responsavel":"Bruno","dia":"dom","inicio":"11:00","fim":"12:30","categoria":"cozinha"}
+{"tipo":"rotina","titulo":"Montar o álbum de fotos","responsavel":"Clara","dia":"dom","inicio":"15:00","fim":"15:45","categoria":"memórias"}
+{"tipo":"recado","de":"Bruno","para":"todos","texto":"Amanhã saio mais cedo: quem busca o Léo às 17h30?","prioridade":"alta","lido":false,"quando":"2026-12-15T19:20"}
+{"tipo":"recado","de":"Ana","para":"Bruno","texto":"Deixei a lista do mercado na geladeira, senha do app senha=mercado123","prioridade":"media","lido":false,"quando":"2026-12-15T20:05"}
+{"tipo":"recado","de":"Clara","para":"todos","texto":"Álbum novo na sala, vejam as fotos do parque!","prioridade":"baixa","lido":true,"quando":"2026-12-14T18:00"}
+{"tipo":"recado","de":"Ana","para":"todos","texto":"Hoje tem ligação com a escola às 16h30, não marcar nada por cima","prioridade":"alta","lido":false,"quando":"2026-12-16T07:15"}
+{"tipo":"recado","de":"Léo","para":"Clara","texto":"Você me ajuda na leitura na quinta?","prioridade":"media","lido":true,"quando":"2026-12-15T21:00"}
+{"tipo":"memoria","titulo":"Gol no treino do Léo","texto":"Ele comemorou correndo para a arquibancada.","autor":"Léo","quando":"2026-12-15"}
+{"tipo":"memoria","titulo":"Piquenique no parque","texto":"Clara levou a câmera e rendeu o álbum novo.","autor":"Clara","quando":"2026-12-13"}
+{"tipo":"memoria","titulo":"Primeira pizza caseira","texto":"Massa torta, forno enfumaçado e todo mundo repetiu.","autor":"Bruno","quando":"2026-12-06"}
+{"tipo":"memoria","titulo":"O primeiro dente do Léo","texto":"Guardado na caixinha azul da estante.","autor":"Ana","quando":"2026-11-29"}
