@@ -1,0 +1,18 @@
+[package]
+name = "ara221"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 221 Família Conectada — rotinas, recados e memórias compartilhadas, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara221"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara221"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
