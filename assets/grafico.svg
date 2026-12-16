@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="Inter, system-ui, sans-serif">
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0a1a"/><stop offset="1" stop-color="#12060d"/></linearGradient></defs>
+<rect width="720" height="420" fill="url(#fundo)"/>
+<text x="40" y="46" font-size="25" font-weight="700" fill="#f7e8ee">ARA 221 — Família Conectada</text>
+<text x="40" y="74" font-size="15" fill="#cfa7b8">demo local (2026-12-16): 16 rotinas · 805 min/semana · 3 recados não lidos · 1 conflito</text>
+<text x="40" y="102" font-size="14" fill="#ff8fab">carga por responsável</text>
+<text x="40" y="135" font-size="15" fill="#f7e8ee">Bruno</text><rect x="130" y="118" width="400" height="24" rx="12" fill="#ffffff14"/><rect x="130" y="118" width="400" height="24" rx="12" fill="#ff5c8a"/><text x="545" y="135" font-size="15" fill="#ffb3c6">320 min · 6 rotinas</text>
+<text x="40" y="177" font-size="15" fill="#f7e8ee">Ana</text><rect x="130" y="160" width="400" height="24" rx="12" fill="#ffffff14"/><rect x="130" y="160" width="325" height="24" rx="12" fill="#ff8fab"/><text x="545" y="177" font-size="15" fill="#ffb3c6">260 min · 5 rotinas</text>
+<text x="40" y="219" font-size="15" fill="#f7e8ee">Clara</text><rect x="130" y="202" width="400" height="24" rx="12" fill="#ffffff14"/><rect x="130" y="202" width="281" height="24" rx="12" fill="#ffb3c6"/><text x="545" y="219" font-size="15" fill="#ffb3c6">225 min · 5 rotinas</text>
+<text x="40" y="261" font-size="15" fill="#f7e8ee">Léo</text><rect x="130" y="244" width="400" height="24" rx="12" fill="#ffffff14"/><rect x="130" y="244" width="0" height="24" rx="12" fill="#c22a5c"/><text x="545" y="261" font-size="15" fill="#ffb3c6">0 min · 0 rotinas</text>
+<text x="40" y="306" font-size="14" fill="#ff8fab">minutos por dia da semana</text>
+<rect x="40" y="335" width="64" height="37" rx="10" fill="#8e1e46"/><text x="72" y="392" font-size="13" fill="#cfa7b8" text-anchor="middle">seg</text><text x="72" y="327" font-size="13" fill="#ffb3c6" text-anchor="middle">100</text>
+<rect x="132" y="316" width="64" height="56" rx="10" fill="#8e1e46"/><text x="164" y="392" font-size="13" fill="#cfa7b8" text-anchor="middle">ter</text><text x="164" y="308" font-size="13" fill="#ffb3c6" text-anchor="middle">150</text>
+<rect x="224" y="324" width="64" height="48" rx="10" fill="#ff5c8a"/><text x="256" y="392" font-size="13" fill="#cfa7b8" text-anchor="middle">qua</text><text x="256" y="316" font-size="13" fill="#ffb3c6" text-anchor="middle">130</text>
+<rect x="316" y="346" width="64" height="26" rx="10" fill="#8e1e46"/><text x="348" y="392" font-size="13" fill="#cfa7b8" text-anchor="middle">qui</text><text x="348" y="338" font-size="13" fill="#ffb3c6" text-anchor="middle">70</text>
+<rect x="408" y="328" width="64" height="44" rx="10" fill="#8e1e46"/><text x="440" y="392" font-size="13" fill="#cfa7b8" text-anchor="middle">sex</text><text x="440" y="320" font-size="13" fill="#ffb3c6" text-anchor="middle">120</text>
+<rect x="500" y="335" width="64" height="37" rx="10" fill="#8e1e46"/><text x="532" y="392" font-size="13" fill="#cfa7b8" text-anchor="middle">sab</text><text x="532" y="327" font-size="13" fill="#ffb3c6" text-anchor="middle">100</text>
+<rect x="592" y="322" width="64" height="50" rx="10" fill="#8e1e46"/><text x="624" y="392" font-size="13" fill="#cfa7b8" text-anchor="middle">dom</text><text x="624" y="314" font-size="13" fill="#ffb3c6" text-anchor="middle">135</text>
+</svg>
